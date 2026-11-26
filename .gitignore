@@ -1,0 +1,21 @@
+cat > .gitignore <<'EOF'
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Datasets and generated artifacts
+data/raw/
+data/processed/
+data/embeddings/
+data/graphs/
+data/reranking/
+
+# Trained models and experiment outputs
+models/
+results/
+EOF
